@@ -8,19 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261027T150000Z
-DTEND:20261027T153000Z
-DTSTAMP:20261027T000000Z
-SUMMARY:Babies & Giggles Storytime
-DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
- language development for caregivers & children ages 0-2.
-LOCATION:West Orange - Community Room 2
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Story Time
-UID:LibCal-10341-17112518
-URL:https://bccls.libcal.com/event/17112518
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261028T170000Z
 DTEND:20261028T180000Z
 DTSTAMP:20261028T000000Z
@@ -1633,12 +1620,12 @@ DESCRIPTION:An America 250 Program\n\nHistorian Glenn LeBoeuf explains how
  Above all\, come hear about the leader who inspired them: Washington's 
  soldiers would not quit this cause or this man. If you have never heard 
  Glenn speak\, strap in for a fantastic experience!\n\nAbout the 
- presenter\n\nSince 1984\, Glenn LeBoeuf has been lecturing in history and 
- biography\, with a particular emphasis on the personalities of George 
- Washington and Abraham Lincoln. His research has contributed to our 
- understanding of their leadership styles and the historical contexts in 
- which they operated\, and his teaching methods have inspired many students 
- to explore the complexities of American history.
+ presenter\n\nSince 1984\, Glenn LeBoeuf has lectured on history and 
+ biography\, emphasizing the personalities of George Washington and Abraham 
+ Lincoln. His research has helped us understand their leadership styles and 
+ the historical contexts in which they operated\, and his teaching methods 
+ have inspired many students to explore the complexities of American 
+ history.
 LOCATION:West Orange - Community Room 1
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Lecture
