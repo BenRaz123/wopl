@@ -8,105 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261030T200000Z
-DTEND:20261030T210000Z
-DTSTAMP:20261030T000000Z
-SUMMARY:Read to a Therapy Dog
-DESCRIPTION:Join us for buddy reading that will build confidence\, skill\, 
- and more with trained therapy dog Ryder!
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Special Event
-UID:LibCal-10341-17579986
-URL:https://bccls.libcal.com/event/17579986
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261031T153000Z
-DTEND:20261031T173000Z
-DTSTAMP:20261031T000000Z
-SUMMARY:STEP ESL
-DESCRIPTION:STEP ( Statewide Training of English Proficiency) ESL 
- PROGRAM\n\nCall the Reference Desk at 973-736-0196 for more information\n
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17136424
-URL:https://bccls.libcal.com/event/17136424
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261031T190000Z
-DTEND:20261031T203000Z
-DTSTAMP:20261031T000000Z
-SUMMARY:Learn English
-DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-16094930
-URL:https://bccls.libcal.com/event/16094930
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261101T190000Z
-DTEND:20261101T203000Z
-DTSTAMP:20261101T000000Z
-SUMMARY:Reeds\, Rhythm & All That Brass
-DESCRIPTION:\n\n An Afternoon of Big Band Music\n\nDon't miss this glorious 
- tribute to the big band era of the 1930s and 1940s with Reeds\, Rhythm & 
- All That Brass (RRB). Featuring the music America danced and swung to 
- during World War II\, one of the most influential periods in music history. 
- RRB's performance offers a nostalgic journey\, recalling the times when 
- Americans danced in music halls across the country to the greatest 
- bandleaders in history.\n\nAbout the presenters\n\nReeds\, Rhythm\, and All 
- That Brass is a 17-piece big band that plays swing-pop standards by the 
- greats\, including Basie\, Ellington\, Goodman\, Sinatra\, and 
- Darin.\n\nFrank Sole\, Henry Nerenberg\, Jay Wilensky\, Darrell Courtley\, 
- and Jeff Rantzer are the regulars in the band.\n\n\n\n
-LOCATION:West Orange - Community Room 1
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17215055
-URL:https://bccls.libcal.com/event/17215055
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261101T190000Z
-DTEND:20261101T203000Z
-DTSTAMP:20261101T000000Z
-SUMMARY:Reeds\, Rhythm & All That Brass
-DESCRIPTION: An Afternoon of Big Band Music\n\nDon't miss this glorious 
- tribute to the big band era of the 1930s and 1940s with Reeds\, Rhythm & 
- All That Brass (RRB). Featuring the music America danced and swung to 
- during World War II\, one of the most influential periods in music history. 
- RRB's performance offers a nostalgic journey\, recalling the times when 
- Americans danced in music halls across the country to the greatest 
- bandleaders in history.\n\nAbout the presenters\n\nReeds\, Rhythm\, and All 
- That Brass is a 17-piece big band that plays swing-pop standards by the 
- greats\, including Basie\, Ellington\, Goodman\, Sinatra\, and 
- Darin.\n\nFrank Sole\, Henry Nerenberg\, Jay Wilensky\, Darrell Courtley\, 
- and Jeff Rantzer are the regulars in the band.
-LOCATION:West Orange - Community Room 2
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17215062
-URL:https://bccls.libcal.com/event/17215062
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261101T200000Z
-DTEND:20261101T210000Z
-DTSTAMP:20261101T000000Z
-SUMMARY:One in Math
-DESCRIPTION:Free K-3rd Math Program\n\nUtilizes self-paced\, structured 
- curriculum\n\nDesigned to overcome math anxiety and build 
- self-confidence\n\nTaught by trained high school students.\n\nPlease 
- register for the West Orange Class at 
- https://oneinmath.com/register-student/\n\nThis program meets weekly 
- September 20th - November 22nd.
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17254488
-URL:https://bccls.libcal.com/event/17254488
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261102T230000Z
 DTEND:20261103T000000Z
 DTSTAMP:20261102T000000Z
@@ -1441,15 +1342,18 @@ BEGIN:VEVENT
 DTSTART:20261209T233000Z
 DTEND:20261210T003000Z
 DTSTAMP:20261209T000000Z
-SUMMARY:Teen Advisory Group
-DESCRIPTION:High school students: Be a library star & help shape teen 
- services at the library. Earn volunteer hours for attending- new members 
- always welcome! Teen Advisory Group meets in the library teen 
- space.\n\nEmail teens@westorangelibrary.org \n\n\n
+SUMMARY:Special Teen Advisory Group Meeting! Polymer Clay Ring Making Class: Create with Phoebe- Please Register
+DESCRIPTION:\n\nDesign and create your own custom fridge frame magnet using 
+ colorful polymer clay! In this hands-on workshop\, teens will learn simple 
+ techniques to craft bold\, modern designs that reflect their personal style 
+ before their creations are baked on-site and assembled into wearable rings 
+ to take home. No experience necessary—all materials are provided\, just 
+ bring your creativity! Open to Anyone entering Grades  9 - 12.
+LOCATION:West Orange - Program Room
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
-UID:LibCal-10341-17989792
-URL:https://bccls.libcal.com/event/17989792
+UID:LibCal-10341-18128731
+URL:https://bccls.libcal.com/event/18128731
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261210T160000Z
@@ -7257,6 +7161,77 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318187
 URL:https://bccls.libcal.com/event/17318187
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271201T150000Z
+DTEND:20271201T180000Z
+DTSTAMP:20271201T000000Z
+SUMMARY:SCORE Business Mentoring
+DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
+ steps to connect with a SCORE mentor and move your business forward with 
+ expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
+ Service Corps of Retired Executives\, now known as SCORE\, offers 
+ entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
+ are experts in entrepreneurship and business operations who volunteer their 
+ time to share their expertise with small business clients. Whether you’re 
+ starting a business\, growing an existing company\, or planning your next 
+ move\, SCORE provides the guidance and tools to help you 
+ succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17931768
+URL:https://bccls.libcal.com/event/17931768
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271201T180000Z
+DTEND:20271201T190000Z
+DTSTAMP:20271201T000000Z
+SUMMARY:English Conversation Class
+DESCRIPTION:\n	Join this informal get-together for anyone who wants to 
+ learn English\, improve their English or just listen to others enjoying 
+ English conversation\n	Everyone is welcome\, regardless of their location\, 
+ educational experience\, or background.\n	The conversation leader will help 
+ everyone practice speaking in English through group social 
+ interaction\n	Easy-to-read books in English will be introduced to improve 
+ vocabulary and comprehension\n	Come for a friendly\, lively atmosphere and 
+ get to know others who want to gain comfort with English 
+ conversation.\n\n\nThis program will be held in the Literacy Room.
+LOCATION:Literacy Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:ESL
+UID:LibCal-10341-17318616
+URL:https://bccls.libcal.com/event/17318616
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271201T190000Z
+DTEND:20271201T203000Z
+DTSTAMP:20271201T000000Z
+SUMMARY:Learn English
+DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
+LOCATION:Literacy Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318692
+URL:https://bccls.libcal.com/event/17318692
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271201T190000Z
+DTEND:20271201T210000Z
+DTSTAMP:20271201T000000Z
+SUMMARY:Tech Talk
+DESCRIPTION:Welcome to Tech Talk. We offer the following:\n\n\n	2-hour 
+ NorthStar Digital Literacy class\n	Assistance with your computer\, 
+ smartphone\, tablet\, or other device\n	20-minute private sessions with 
+ tech instructors\n\n\nPlease call the Reference Desk to make your 
+ appointment: (973) 736-0196\n\nThis class meets in the Community Room while 
+ the lower level is repaired. Unfortunately\, computer access is limited.
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Technology
+UID:LibCal-10341-17318762
+URL:https://bccls.libcal.com/event/17318762
 END:VEVENT
 
 END:VCALENDAR
