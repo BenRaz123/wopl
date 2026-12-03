@@ -8,21 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261102T230000Z
-DTEND:20261103T000000Z
-DTSTAMP:20261102T000000Z
-SUMMARY:Rosetta Stone Language Lab
-DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
- language learning software is available for free with your library card. 
- Find a program specifically tailored to your learning style and strengthen 
- your language skills for travel\, work\, or fun.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-16094978
-URL:https://bccls.libcal.com/event/16094978
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 DTSTAMP:20261103T000000Z
@@ -1340,7 +1325,7 @@ URL:https://bccls.libcal.com/event/18006737
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261209T233000Z
-DTEND:20261210T003000Z
+DTEND:20261210T013000Z
 DTSTAMP:20261209T000000Z
 SUMMARY:Special Teen Advisory Group Meeting! Polymer Clay Ring Making Class: Create with Phoebe- Please Register
 DESCRIPTION:\n\nDesign and create your own custom fridge frame magnet using 
