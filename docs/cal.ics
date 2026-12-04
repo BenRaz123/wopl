@@ -8,30 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-DTSTAMP:20261103T000000Z
-SUMMARY:CLOSED- Election Day
-DESCRIPTION:Vote!
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17801614
-URL:https://bccls.libcal.com/event/17801614
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261103T160000Z
-DTEND:20261103T163000Z
-DTSTAMP:20261103T000000Z
-SUMMARY:Babies & Giggles Storytime CANCELLED
-DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
- language development for caregivers & children ages 0-2.
-LOCATION:West Orange - Community Room 2
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Story Time
-UID:LibCal-10341-17112519
-URL:https://bccls.libcal.com/event/17112519
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261104T180000Z
 DTEND:20261104T190000Z
 DTSTAMP:20261104T000000Z
@@ -1148,6 +1124,17 @@ UID:LibCal-10341-17998295
 URL:https://bccls.libcal.com/event/17998295
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261204T210000Z
+DTEND:20261204T220000Z
+DTSTAMP:20261204T000000Z
+SUMMARY:Board Games
+DESCRIPTION:Children 3  can play various board games & puzzles.
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Games
+UID:LibCal-10341-18158572
+URL:https://bccls.libcal.com/event/18158572
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261205T163000Z
 DTEND:20261205T183000Z
 DTSTAMP:20261205T000000Z
@@ -1407,6 +1394,17 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Lecture
 UID:LibCal-10341-16936546
 URL:https://bccls.libcal.com/event/16936546
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261211T210000Z
+DTEND:20261211T220000Z
+DTSTAMP:20261211T000000Z
+SUMMARY:Board Games
+DESCRIPTION:Children 3  can play various board games & puzzles.
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Games
+UID:LibCal-10341-18158573
+URL:https://bccls.libcal.com/event/18158573
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
@@ -1879,6 +1877,7 @@ DESCRIPTION:\n	Join this informal get-together for anyone who wants to
  vocabulary and comprehension\n	Come for a friendly\, lively atmosphere and 
  get to know others who want to gain comfort with English 
  conversation.\n\n\nThis program will be held in the Literacy Room.
+LOCATION:Literacy Room
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:ESL
 UID:LibCal-10341-17318568
@@ -2005,17 +2004,17 @@ DTSTART:20270106T150000Z
 DTEND:20270106T180000Z
 DTSTAMP:20270106T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -2147,17 +2146,17 @@ DTSTART:20270113T150000Z
 DTEND:20270113T180000Z
 DTSTAMP:20270113T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -2281,17 +2280,17 @@ DTSTART:20270120T150000Z
 DTEND:20270120T180000Z
 DTSTAMP:20270120T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -2391,17 +2390,17 @@ DTSTART:20270127T150000Z
 DTEND:20270127T180000Z
 DTSTAMP:20270127T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -2501,17 +2500,17 @@ DTSTART:20270203T150000Z
 DTEND:20270203T180000Z
 DTSTAMP:20270203T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -2611,17 +2610,17 @@ DTSTART:20270210T150000Z
 DTEND:20270210T180000Z
 DTSTAMP:20270210T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -2732,17 +2731,17 @@ DTSTART:20270217T150000Z
 DTEND:20270217T180000Z
 DTSTAMP:20270217T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -2842,17 +2841,17 @@ DTSTART:20270224T150000Z
 DTEND:20270224T180000Z
 DTSTAMP:20270224T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -2952,17 +2951,17 @@ DTSTART:20270303T150000Z
 DTEND:20270303T180000Z
 DTSTAMP:20270303T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3062,17 +3061,17 @@ DTSTART:20270310T150000Z
 DTEND:20270310T180000Z
 DTSTAMP:20270310T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3172,17 +3171,17 @@ DTSTART:20270317T140000Z
 DTEND:20270317T170000Z
 DTSTAMP:20270317T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3282,17 +3281,17 @@ DTSTART:20270324T140000Z
 DTEND:20270324T170000Z
 DTSTAMP:20270324T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3403,17 +3402,17 @@ DTSTART:20270331T140000Z
 DTEND:20270331T170000Z
 DTSTAMP:20270331T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3513,17 +3512,17 @@ DTSTART:20270407T140000Z
 DTEND:20270407T170000Z
 DTSTAMP:20270407T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3623,17 +3622,17 @@ DTSTART:20270414T140000Z
 DTEND:20270414T170000Z
 DTSTAMP:20270414T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3733,17 +3732,17 @@ DTSTART:20270421T140000Z
 DTEND:20270421T170000Z
 DTSTAMP:20270421T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3843,17 +3842,17 @@ DTSTART:20270428T140000Z
 DTEND:20270428T170000Z
 DTSTAMP:20270428T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -3953,17 +3952,17 @@ DTSTART:20270505T140000Z
 DTEND:20270505T170000Z
 DTSTAMP:20270505T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4063,17 +4062,17 @@ DTSTART:20270512T140000Z
 DTEND:20270512T170000Z
 DTSTAMP:20270512T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4173,17 +4172,17 @@ DTSTART:20270519T140000Z
 DTEND:20270519T170000Z
 DTSTAMP:20270519T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4283,17 +4282,17 @@ DTSTART:20270526T140000Z
 DTEND:20270526T170000Z
 DTSTAMP:20270526T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4404,17 +4403,17 @@ DTSTART:20270602T140000Z
 DTEND:20270602T170000Z
 DTSTAMP:20270602T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4514,17 +4513,17 @@ DTSTART:20270609T140000Z
 DTEND:20270609T170000Z
 DTSTAMP:20270609T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4624,17 +4623,17 @@ DTSTART:20270616T140000Z
 DTEND:20270616T170000Z
 DTSTAMP:20270616T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4734,17 +4733,17 @@ DTSTART:20270623T140000Z
 DTEND:20270623T170000Z
 DTSTAMP:20270623T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4844,17 +4843,17 @@ DTSTART:20270630T140000Z
 DTEND:20270630T170000Z
 DTSTAMP:20270630T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -4965,17 +4964,17 @@ DTSTART:20270707T140000Z
 DTEND:20270707T170000Z
 DTSTAMP:20270707T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5075,17 +5074,17 @@ DTSTART:20270714T140000Z
 DTEND:20270714T170000Z
 DTSTAMP:20270714T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5185,17 +5184,17 @@ DTSTART:20270721T140000Z
 DTEND:20270721T170000Z
 DTSTAMP:20270721T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5295,17 +5294,17 @@ DTSTART:20270728T140000Z
 DTEND:20270728T170000Z
 DTSTAMP:20270728T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5405,17 +5404,17 @@ DTSTART:20270804T140000Z
 DTEND:20270804T170000Z
 DTSTAMP:20270804T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5515,17 +5514,17 @@ DTSTART:20270811T140000Z
 DTEND:20270811T170000Z
 DTSTAMP:20270811T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5625,17 +5624,17 @@ DTSTART:20270818T140000Z
 DTEND:20270818T170000Z
 DTSTAMP:20270818T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5735,17 +5734,17 @@ DTSTART:20270825T140000Z
 DTEND:20270825T170000Z
 DTSTAMP:20270825T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5845,17 +5844,17 @@ DTSTART:20270901T140000Z
 DTEND:20270901T170000Z
 DTSTAMP:20270901T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -5954,17 +5953,17 @@ DTSTART:20270908T140000Z
 DTEND:20270908T170000Z
 DTSTAMP:20270908T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6052,17 +6051,17 @@ DTSTART:20270915T140000Z
 DTEND:20270915T170000Z
 DTSTAMP:20270915T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6150,17 +6149,17 @@ DTSTART:20270922T140000Z
 DTEND:20270922T170000Z
 DTSTAMP:20270922T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6248,17 +6247,17 @@ DTSTART:20270929T140000Z
 DTEND:20270929T170000Z
 DTSTAMP:20270929T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6346,17 +6345,17 @@ DTSTART:20271006T140000Z
 DTEND:20271006T170000Z
 DTSTAMP:20271006T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6444,17 +6443,17 @@ DTSTART:20271013T140000Z
 DTEND:20271013T170000Z
 DTSTAMP:20271013T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6542,17 +6541,17 @@ DTSTART:20271020T140000Z
 DTEND:20271020T170000Z
 DTSTAMP:20271020T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6640,17 +6639,17 @@ DTSTART:20271027T140000Z
 DTEND:20271027T170000Z
 DTSTAMP:20271027T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6738,17 +6737,17 @@ DTSTART:20271103T140000Z
 DTEND:20271103T170000Z
 DTSTAMP:20271103T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6836,17 +6835,17 @@ DTSTART:20271110T150000Z
 DTEND:20271110T180000Z
 DTSTAMP:20271110T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -6934,17 +6933,17 @@ DTSTART:20271117T150000Z
 DTEND:20271117T180000Z
 DTSTAMP:20271117T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -7043,17 +7042,17 @@ DTSTART:20271124T150000Z
 DTEND:20271124T180000Z
 DTSTAMP:20271124T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -7152,17 +7151,17 @@ DTSTART:20271201T150000Z
 DTEND:20271201T180000Z
 DTSTAMP:20271201T000000Z
 SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\n5 Steps for Mentoring\n\n\n\n\nFollow five simple 
- steps to connect with a SCORE mentor and move your business forward with 
- expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n\n\n\n\nThe 
- Service Corps of Retired Executives\, now known as SCORE\, offers 
- entrepreneurs free\, confidential drop in business mentoring. SCORE mentors 
- are experts in entrepreneurship and business operations who volunteer their 
- time to share their expertise with small business clients. Whether you’re 
- starting a business\, growing an existing company\, or planning your next 
- move\, SCORE provides the guidance and tools to help you 
- succeed.\n\nhttps://www.score.org/nj/metro-nj/\n
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
 LOCATION:West Orange - Computer Lab
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
@@ -7217,6 +7216,18 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Technology
 UID:LibCal-10341-17318762
 URL:https://bccls.libcal.com/event/17318762
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271204T200000Z
+DTEND:20271204T213000Z
+DTSTAMP:20271204T000000Z
+SUMMARY:Learn English
+DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
+LOCATION:Literacy Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318831
+URL:https://bccls.libcal.com/event/17318831
 END:VEVENT
 
 END:VCALENDAR
