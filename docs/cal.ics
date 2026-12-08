@@ -8,24 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261106T180000Z
-DTEND:20261106T203000Z
-DTSTAMP:20261106T000000Z
-SUMMARY:First Friday Film: The Sheep Detectives
-DESCRIPTION:The Sheep Detectives (2026)\nPG\, 1h 49m\n\nFeaturing: Hugh 
- Jackman\, Regina Hall\, Brett Goldstein\, Julia Louis-Dreyfus & many 
- more!\nDirected by: Kyle Balda\n\nEvery night a shepherd reads aloud a 
- murder mystery\, pretending his sheep can understand. When he is found 
- dead\, the sheep realize at once that it was a murder and think they know 
- everything about how to go about solving it. --IMDB\n\nBased on the novel 
- Three Bags Full\, the first of a hit mystery series by Leonie Swann
-LOCATION:West Orange - Community Room 2\, West Orange Public Library
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Movie
-UID:LibCal-10341-16200639
-URL:https://bccls.libcal.com/event/16200639
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261107T163000Z
 DTEND:20261107T183000Z
 DTSTAMP:20261107T000000Z
@@ -1123,6 +1105,17 @@ UID:LibCal-10341-16094984
 URL:https://bccls.libcal.com/event/16094984
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261208T000000Z
+SUMMARY:CLOSING @ 1 PM- Staff Training
+DESCRIPTION:
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18173113
+URL:https://bccls.libcal.com/event/18173113
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261208T160000Z
 DTEND:20261208T163000Z
 DTSTAMP:20261208T000000Z
@@ -2150,19 +2143,6 @@ UID:LibCal-10341-17318142
 URL:https://bccls.libcal.com/event/17318142
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20270120T110000Z
-DTEND:20270120T120000Z
-DTSTAMP:20270120T000000Z
-SUMMARY:January Romance Book Club
-DESCRIPTION:A book club for adults who want to read in community. We meet 
- one Wednesday Evening a month\n\n--\n\n
-LOCATION:Literacy Room\, West Orange Public Library
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Book Club
-UID:LibCal-10341-18052453
-URL:https://bccls.libcal.com/event/18052453
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20270120T150000Z
 DTEND:20270120T180000Z
 DTSTAMP:20270120T000000Z
@@ -2232,6 +2212,20 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Technology
 UID:LibCal-10341-17318717
 URL:https://bccls.libcal.com/event/17318717
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270120T230000Z
+DTEND:20270121T000000Z
+DTSTAMP:20270120T000000Z
+SUMMARY:January Romance Book Club: Into the Blue by Emma Brodie
+DESCRIPTION:A book club for adults who want to read in community. We meet 
+ one Wednesday Evening a month to discuss the romance pick of the month. 
+ \n\n--\n\n
+LOCATION:Literacy Room\, West Orange Public Library
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Book Club
+UID:LibCal-10341-18052453
+URL:https://bccls.libcal.com/event/18052453
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270121T190000Z
