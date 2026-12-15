@@ -8,88 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261113T210000Z
-DTEND:20261113T220000Z
-DTSTAMP:20261113T000000Z
-SUMMARY:Board Games
-DESCRIPTION:Children 3  can play various board games & puzzles.
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Games
-UID:LibCal-10341-17873274
-URL:https://bccls.libcal.com/event/17873274
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261114T163000Z
-DTEND:20261114T183000Z
-DTSTAMP:20261114T000000Z
-SUMMARY:STEP ESL
-DESCRIPTION:STEP ( Statewide Training of English Proficiency) ESL 
- PROGRAM\n\nCall the Reference Desk at 973-736-0196 for more information\n
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17136426
-URL:https://bccls.libcal.com/event/17136426
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261114T170000Z
-DTEND:20261114T180000Z
-DTSTAMP:20261114T000000Z
-SUMMARY:Slow Yoga & Meditation
-DESCRIPTION:with Lea Peace & fellow members of Empty Cloud 
- Monastery\n\nTake a moment to re-center with instructors from the Empty 
- Cloud monastery in this peaceful\, contemplative yoga and meditation 
- practice. While seated in chairs\, participants will engage in breathing 
- control and concentration\, explore the range of motion in their joints\, 
- and strengthen their core muscles\, then stand up and balance for a brief 
- period.\n\nAbout the presenter\n\nLea Peace has been practicing yoga for 
- years and is certified for yoga instruction by the Kripalu Center for Yoga 
- and Health in Massachusetts. She will be joined by fellow members of Empty 
- Cloud\, a gender-inclusive international Buddhist monastery based in West 
- Orange. \n\n
-LOCATION:West Orange - Community Room 1
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Health & Wellness
-UID:LibCal-10341-17689185
-URL:https://bccls.libcal.com/event/17689185
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261114T190000Z
-DTEND:20261114T200000Z
-DTSTAMP:20261114T000000Z
-SUMMARY:John Lennon: Life\, Legend\, and Legacy
-DESCRIPTION:A presentation by John Paul Groom\n\nAbout the program \n\nThe 
- beginning of The Beatles took place at a summer garden fete at St. Peter's 
- Church in Woolton\, Liverpool\, on July 6\, 1957\, marking a watershed 
- point in music history. When John Lennon was 16 years old and performing 
- with his skiffle band The Quarrymen\, a common acquaintance called Ivan 
- Vaughan\, introduced him to Paul McCartney\, who was 15 years old at the 
- time. This one-of-a-kind partnership altered the course of music 
- irrevocably\, and our presenter will trace its history.\n\nAbout the 
- presenter\n\nJohn Paul Groom gives historical presentations about the 
- 1960s\, with a particular focus on The Beatles. Originally from Liverpool\, 
- Groom resided in the same city as John Lennon and George Harrison\, 
- participated in the same Sunday school as John Lennon\, and went to the 
- same high school as Paul McCartney and George Harrison.  \n\n
-LOCATION:West Orange - Community Room 1
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Lecture
-UID:LibCal-10341-17488200
-URL:https://bccls.libcal.com/event/17488200
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261114T200000Z
-DTEND:20261114T213000Z
-DTSTAMP:20261114T000000Z
-SUMMARY:Learn English
-DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-16094932
-URL:https://bccls.libcal.com/event/16094932
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261115T190000Z
 DTEND:20261115T194500Z
 DTSTAMP:20261115T000000Z
@@ -1867,6 +1785,36 @@ UID:LibCal-10341-17048694
 URL:https://bccls.libcal.com/event/17048694
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270116T190000Z
+DTEND:20270116T203000Z
+DTSTAMP:20270116T000000Z
+SUMMARY:New Jersey: The Invention State
+DESCRIPTION:About the program\n\nFrom Thomas Edison to the ice cream cone\, 
+ New Jersey has a long history of patents. Author Linda Barth will discuss 
+ some wonderful\, useful\, fun\, and even silly inventions that have their 
+ roots in New Jersey.\n\nMany people know about Edison's "invention factory" 
+ in Menlo Park\, where he patented the phonograph\, the light bulb\, and 
+ many other new ideas. But the Garden State has also given the world many 
+ other remarkable ideas\, like sound and music in movies and the drive-in 
+ theater. Jersey is home to the first blueberry plant and many tasty 
+ treats\, including ice cream cones and M&Ms®. New Jersey is also where 
+ many famous things in American life began\, like Bubble Wrap®\, the 
+ beach\, Band-Aid®\, and even Major League Baseball. It would be very 
+ difficult to live without the vacuum cleaner\, plastic\, and air 
+ conditioning. The state is also where many important medical and surgical 
+ improvements took place.\n\nThis program is part of the New Jersey Speaks 
+ Lecture Series.\n\nAbout the presenter\n\nLinda Barth is a local history 
+ and travel writer\, guide\, and retired schoolteacher. She is the author of 
+ A History of Inventing in New Jersey: From Thomas Edison to the Ice Cream 
+ Cone (Arcadia\, 2013) and is a contributor to the Encyclopedia of New 
+ Jersey and Hidden New Jersey.\n\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17739183
+URL:https://bccls.libcal.com/event/17739183
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270116T200000Z
 DTEND:20270116T213000Z
 DTSTAMP:20270116T000000Z
@@ -1979,10 +1927,12 @@ BEGIN:VEVENT
 DTSTART:20270120T230000Z
 DTEND:20270121T000000Z
 DTSTAMP:20270120T000000Z
-SUMMARY:January Romance Book Club: Into the Blue by Emma Brodie
-DESCRIPTION:A book club for adults who want to read in community. We meet 
- one Wednesday Evening a month to discuss the romance pick of the month. 
- \n\n--\n\n
+SUMMARY:Romance Book Club: Into the Blue by Emma Brodie
+DESCRIPTION:A book club for romance readers. We meet one Wednesday evening 
+ a month to discuss a common title.  \n\n--\n\nINTO THE BLUE\nby Emma Brodie 
+ (2026)\n\nAn epic\, decade-spanning love story that blazes through the 
+ worlds of acting and comedy\, and charts a connection so powerful it might 
+ just break space and time itself. -publisher
 LOCATION:Literacy Room\, West Orange Public Library
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Book Club
@@ -2008,8 +1958,12 @@ DTSTAMP:20270122T000000Z
 SUMMARY:January Book Club: Dominion
 DESCRIPTION:A book club for adults who want to read in community. We meet 
  one Friday morning a month to chat about a title we read in 
- common.\n\n--\n\nDOMINION\nby Addie E. Citchens (2025)\n\nCopies will be 
- available at the Circulation Desk starting December 18. \n\n
+ common.\n\n--\n\nDOMINION\nby Addie E. Citchens (2025)\n\nA Mississippi 
+ reverend rules his town from the pulpit\, barbershop\, and radio booth\, 
+ but when his golden-boy son makes a shocking choice\, the women in his 
+ orbit must decide which secrets are worth keeping. A taut\, literary family 
+ drama by an acclaimed debut author. \n\n\n\n\n\nCopies will be available at 
+ the Circulation Desk starting December 18. \n\n
 LOCATION:Literacy Room\, West Orange Public Library
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Book Club
@@ -2027,6 +1981,35 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318786
 URL:https://bccls.libcal.com/event/17318786
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270124T190000Z
+DTEND:20270124T200000Z
+DTSTAMP:20270124T000000Z
+SUMMARY:The FrostKings
+DESCRIPTION:\n\nThe FrostKings are a group hailing from the Northern Jersey 
+ region that plays swing\, blues\, and R&B. Having performed at numerous 
+ festivals and venues throughout the years\, The FrostKings are well-known 
+ to music lovers in the region. The FrostKings are equally at home playing 
+ swinging shuffles\, slow blues\, or full-tilt boogies\, drawing inspiration 
+ from the West Coast swing of Louis Jordan and T-Bone Walker\, the classic 
+ blues of Luther "Guitar Jr." Johnson\, B.B. King\, Eddie "Clean Head" 
+ Vinson\, and Muddy Waters\, as well as the R&B of Jackie Brenston and Otis 
+ Redding. Their icy-cold tones will convert you to swing blues if you aren't 
+ already a fan. Come relax with The FrostKings!\n\nAbout the 
+ artists\n\n\n	Alex De Lazzari is one of New York's youngest tenor 
+ saxophonists.\n	Big Al Krotoff\, a native of New Jersey\, provides vocals 
+ and guitar. He has played with North Jersey favorites such as the Voodoo 
+ Road Blues Band\, the Lark Brothers Band\, and currently the FrostKings for 
+ over 20 years.\n	Masaaki Saito plays upright bass. Originally from North 
+ Jersey\, he began playing guitar at the age of 13.\n	For more than 35 
+ years\, Harry "Hurricane" Fiorilli has been rocking on drums and providing 
+ a solid foundation for The FrostKings.\n\n\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17849583
+URL:https://bccls.libcal.com/event/17849583
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270125T230000Z
@@ -2160,6 +2143,22 @@ UID:LibCal-10341-18029398
 URL:https://bccls.libcal.com/event/18029398
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270201T140000Z
+DTEND:20270201T190000Z
+DTSTAMP:20270201T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834380
+URL:https://bccls.libcal.com/event/17834380
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270201T230000Z
 DTEND:20270202T000000Z
 DTSTAMP:20270201T000000Z
@@ -2173,6 +2172,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318144
 URL:https://bccls.libcal.com/event/17318144
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270203T140000Z
+DTEND:20270203T190000Z
+DTSTAMP:20270203T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834381
+URL:https://bccls.libcal.com/event/17834381
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270203T150000Z
@@ -2270,6 +2285,22 @@ UID:LibCal-10341-17318788
 URL:https://bccls.libcal.com/event/17318788
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270208T140000Z
+DTEND:20270208T190000Z
+DTSTAMP:20270208T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834382
+URL:https://bccls.libcal.com/event/17834382
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270208T230000Z
 DTEND:20270209T000000Z
 DTSTAMP:20270208T000000Z
@@ -2283,6 +2314,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318145
 URL:https://bccls.libcal.com/event/17318145
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270210T140000Z
+DTEND:20270210T190000Z
+DTSTAMP:20270210T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834383
+URL:https://bccls.libcal.com/event/17834383
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270210T150000Z
@@ -2391,6 +2438,22 @@ UID:LibCal-10341-17846009
 URL:https://bccls.libcal.com/event/17846009
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270215T140000Z
+DTEND:20270215T190000Z
+DTSTAMP:20270215T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834384
+URL:https://bccls.libcal.com/event/17834384
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270215T230000Z
 DTEND:20270216T000000Z
 DTSTAMP:20270215T000000Z
@@ -2404,6 +2467,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318146
 URL:https://bccls.libcal.com/event/17318146
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270217T140000Z
+DTEND:20270217T190000Z
+DTSTAMP:20270217T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834385
+URL:https://bccls.libcal.com/event/17834385
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270217T150000Z
@@ -2501,6 +2580,22 @@ UID:LibCal-10341-17318790
 URL:https://bccls.libcal.com/event/17318790
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270222T140000Z
+DTEND:20270222T190000Z
+DTSTAMP:20270222T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834386
+URL:https://bccls.libcal.com/event/17834386
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270222T230000Z
 DTEND:20270223T000000Z
 DTSTAMP:20270222T000000Z
@@ -2514,6 +2609,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318147
 URL:https://bccls.libcal.com/event/17318147
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270224T140000Z
+DTEND:20270224T190000Z
+DTSTAMP:20270224T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834387
+URL:https://bccls.libcal.com/event/17834387
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270224T150000Z
@@ -2611,6 +2722,22 @@ UID:LibCal-10341-17318791
 URL:https://bccls.libcal.com/event/17318791
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270301T140000Z
+DTEND:20270301T190000Z
+DTSTAMP:20270301T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834388
+URL:https://bccls.libcal.com/event/17834388
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270301T230000Z
 DTEND:20270302T000000Z
 DTSTAMP:20270301T000000Z
@@ -2624,6 +2751,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318148
 URL:https://bccls.libcal.com/event/17318148
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270303T140000Z
+DTEND:20270303T190000Z
+DTSTAMP:20270303T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834389
+URL:https://bccls.libcal.com/event/17834389
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270303T150000Z
@@ -2721,6 +2864,22 @@ UID:LibCal-10341-17318792
 URL:https://bccls.libcal.com/event/17318792
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270308T140000Z
+DTEND:20270308T190000Z
+DTSTAMP:20270308T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834390
+URL:https://bccls.libcal.com/event/17834390
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270308T230000Z
 DTEND:20270309T000000Z
 DTSTAMP:20270308T000000Z
@@ -2734,6 +2893,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318149
 URL:https://bccls.libcal.com/event/17318149
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270310T140000Z
+DTEND:20270310T190000Z
+DTSTAMP:20270310T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834391
+URL:https://bccls.libcal.com/event/17834391
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270310T150000Z
@@ -2831,6 +3006,22 @@ UID:LibCal-10341-17318793
 URL:https://bccls.libcal.com/event/17318793
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270315T130000Z
+DTEND:20270315T180000Z
+DTSTAMP:20270315T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834392
+URL:https://bccls.libcal.com/event/17834392
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270315T220000Z
 DTEND:20270315T230000Z
 DTSTAMP:20270315T000000Z
@@ -2844,6 +3035,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318150
 URL:https://bccls.libcal.com/event/17318150
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270317T130000Z
+DTEND:20270317T180000Z
+DTSTAMP:20270317T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834393
+URL:https://bccls.libcal.com/event/17834393
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270317T140000Z
@@ -2941,6 +3148,22 @@ UID:LibCal-10341-17318794
 URL:https://bccls.libcal.com/event/17318794
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270322T130000Z
+DTEND:20270322T180000Z
+DTSTAMP:20270322T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834394
+URL:https://bccls.libcal.com/event/17834394
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270322T220000Z
 DTEND:20270322T230000Z
 DTSTAMP:20270322T000000Z
@@ -2954,6 +3177,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318151
 URL:https://bccls.libcal.com/event/17318151
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270324T130000Z
+DTEND:20270324T180000Z
+DTSTAMP:20270324T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834395
+URL:https://bccls.libcal.com/event/17834395
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270324T140000Z
@@ -3062,6 +3301,22 @@ UID:LibCal-10341-17846016
 URL:https://bccls.libcal.com/event/17846016
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270329T130000Z
+DTEND:20270329T180000Z
+DTSTAMP:20270329T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834396
+URL:https://bccls.libcal.com/event/17834396
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270329T220000Z
 DTEND:20270329T230000Z
 DTSTAMP:20270329T000000Z
@@ -3075,6 +3330,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318152
 URL:https://bccls.libcal.com/event/17318152
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270331T130000Z
+DTEND:20270331T180000Z
+DTSTAMP:20270331T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834397
+URL:https://bccls.libcal.com/event/17834397
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270331T140000Z
@@ -3172,6 +3443,22 @@ UID:LibCal-10341-17318796
 URL:https://bccls.libcal.com/event/17318796
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270405T130000Z
+DTEND:20270405T180000Z
+DTSTAMP:20270405T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834398
+URL:https://bccls.libcal.com/event/17834398
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270405T220000Z
 DTEND:20270405T230000Z
 DTSTAMP:20270405T000000Z
@@ -3185,6 +3472,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318153
 URL:https://bccls.libcal.com/event/17318153
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270407T130000Z
+DTEND:20270407T180000Z
+DTSTAMP:20270407T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834399
+URL:https://bccls.libcal.com/event/17834399
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270407T140000Z
@@ -3282,6 +3585,22 @@ UID:LibCal-10341-17318797
 URL:https://bccls.libcal.com/event/17318797
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270412T130000Z
+DTEND:20270412T180000Z
+DTSTAMP:20270412T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834400
+URL:https://bccls.libcal.com/event/17834400
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270412T220000Z
 DTEND:20270412T230000Z
 DTSTAMP:20270412T000000Z
@@ -3295,6 +3614,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318154
 URL:https://bccls.libcal.com/event/17318154
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270414T130000Z
+DTEND:20270414T180000Z
+DTSTAMP:20270414T000000Z
+SUMMARY:AARP Foundation Tax-Aide
+DESCRIPTION:Don’t miss your chance for tax help from a team you can trust 
+ — it’s FREE. AARP Foundation Tax-Aide provides reliable tax prep from 
+ IRS-certified volunteers so your taxes are done right. \n\nCall the Library 
+ at 973-736-0196 starting January 15\, 2027 to make an appointment. The 
+ program runs from February 1- April 14\n
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17834401
+URL:https://bccls.libcal.com/event/17834401
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270414T140000Z
@@ -7020,6 +7355,77 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318189
 URL:https://bccls.libcal.com/event/17318189
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271215T150000Z
+DTEND:20271215T180000Z
+DTSTAMP:20271215T000000Z
+SUMMARY:SCORE Business Mentoring
+DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
+ known as SCORE\, offers entrepreneurs free\, confidential drop in business 
+ mentoring. SCORE mentors are experts in entrepreneurship and business 
+ operations who volunteer their time to share their expertise with small 
+ business clients. Whether you’re starting a business\, growing an 
+ existing company\, or planning your next move\, SCORE provides the guidance 
+ and tools to help you succeed.\n\n\n\n 
+ \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
+ Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
+ and move your business forward with expert 
+ guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17931770
+URL:https://bccls.libcal.com/event/17931770
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271215T180000Z
+DTEND:20271215T190000Z
+DTSTAMP:20271215T000000Z
+SUMMARY:English Conversation Class
+DESCRIPTION:\n	Join this informal get-together for anyone who wants to 
+ learn English\, improve their English or just listen to others enjoying 
+ English conversation\n	Everyone is welcome\, regardless of their location\, 
+ educational experience\, or background.\n	The conversation leader will help 
+ everyone practice speaking in English through group social 
+ interaction\n	Easy-to-read books in English will be introduced to improve 
+ vocabulary and comprehension\n	Come for a friendly\, lively atmosphere and 
+ get to know others who want to gain comfort with English 
+ conversation.\n\n\nThis program will be held in the Literacy Room.
+LOCATION:Literacy Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:ESL
+UID:LibCal-10341-17318618
+URL:https://bccls.libcal.com/event/17318618
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271215T190000Z
+DTEND:20271215T203000Z
+DTSTAMP:20271215T000000Z
+SUMMARY:Learn English
+DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
+LOCATION:Literacy Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318694
+URL:https://bccls.libcal.com/event/17318694
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271215T190000Z
+DTEND:20271215T210000Z
+DTSTAMP:20271215T000000Z
+SUMMARY:Tech Talk
+DESCRIPTION:Welcome to Tech Talk. We offer the following:\n\n\n	2-hour 
+ NorthStar Digital Literacy class\n	Assistance with your computer\, 
+ smartphone\, tablet\, or other device\n	20-minute private sessions with 
+ tech instructors\n\n\nPlease call the Reference Desk to make your 
+ appointment: (973) 736-0196\n\nThis class meets in the Community Room while 
+ the lower level is repaired. Unfortunately\, computer access is limited.
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Technology
+UID:LibCal-10341-17318764
+URL:https://bccls.libcal.com/event/17318764
 END:VEVENT
 
 END:VCALENDAR
