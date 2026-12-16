@@ -1099,7 +1099,7 @@ DESCRIPTION:GOOD SPIRITS\nby B.K. Borison (2025)\n\nNolan Callahan haunts
  Harriet York\, who's not exactly Scrooge\, but as she and Nolan begin to 
  examine her past\, they discover threads that bind them together -- and 
  realize there might be more to moving on than expected. --EBSCO 
- NoveList\n\n
+ NoveList\n\nhttps://us02web.zoom.us/j/88335391312?pwd=Ewzw6wArKN8yacOhtoaFVvrNKa8PVO.1\n\n
 LOCATION:Literacy Room\, West Orange Public Library
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Book Club
@@ -1685,6 +1685,18 @@ BEGIN:VEVENT
 DTSTART:20270113T150000Z
 DTEND:20270113T180000Z
 DTSTAMP:20270113T000000Z
+SUMMARY:Rep. McIver Office Hours
+DESCRIPTION:
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18273683
+URL:https://bccls.libcal.com/event/18273683
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270113T150000Z
+DTEND:20270113T180000Z
+DTSTAMP:20270113T000000Z
 SUMMARY:SCORE Business Mentoring
 DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
  known as SCORE\, offers entrepreneurs free\, confidential drop in business 
@@ -1979,10 +1991,10 @@ UID:LibCal-10341-18052453
 URL:https://bccls.libcal.com/event/18052453
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20270120T233000Z
-DTEND:20270121T003000Z
+DTSTART:20270120T230000Z
+DTEND:20270121T010000Z
 DTSTAMP:20270120T000000Z
-SUMMARY:Teen Drawing Class
+SUMMARY:Teen Drawing Class- Please Register
 DESCRIPTION:Get started and learn the fundamentals of drawing! Open to 
  Grades 9 - 12.
 LOCATION:West Orange - Program Room
