@@ -8,54 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261115T190000Z
-DTEND:20261115T194500Z
-DTSTAMP:20261115T000000Z
-SUMMARY:Mr. Corbitt Musical Storytime
-DESCRIPTION:Join Mr. Corbitt for an energetic and enriching 
- storytime/singalong/concert hybrid for 6 months - 6 years old.
-LOCATION:West Orange - Community Room 2
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Story Time
-UID:LibCal-10341-17828709
-URL:https://bccls.libcal.com/event/17828709
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261115T190000Z
-DTEND:20261115T210000Z
-DTSTAMP:20261115T000000Z
-SUMMARY:Crochet for Beginners: Pt 2
-DESCRIPTION:with Jessica Pollock\, JFP Handmade Crafts\n\nSession 2: Nov 
- 15\, 2pm-4pm\nParticipants will apply their new skills to create a simple\, 
- functional project: a crocheted bookmark. By the end of the workshop\, they 
- will have gained foundational crochet skills and completed a project they 
- can use and enjoy.\n\nLimited to participants who attended the first 
- session on Nov 8.\n\nRegister here for the two-session workshop: 
- https://bccls.libcal.com/event/17302587
-LOCATION:Literacy Room\, West Orange Public Library
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Craft
-UID:LibCal-10341-17303273
-URL:https://bccls.libcal.com/event/17303273
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261115T200000Z
-DTEND:20261115T210000Z
-DTSTAMP:20261115T000000Z
-SUMMARY:One in Math
-DESCRIPTION:Free K-3rd Math Program\n\nUtilizes self-paced\, structured 
- curriculum\n\nDesigned to overcome math anxiety and build 
- self-confidence\n\nTaught by trained high school students.\n\nPlease 
- register for the West Orange Class at 
- https://oneinmath.com/register-student/\n\nThis program meets weekly 
- September 13th - November 22nd.
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17254490
-URL:https://bccls.libcal.com/event/17254490
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261116T210000Z
 DTEND:20261116T220000Z
 DTSTAMP:20261116T000000Z
@@ -1631,6 +1583,19 @@ UID:LibCal-10341-17318715
 URL:https://bccls.libcal.com/event/17318715
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270107T000000Z
+DTEND:20270107T010000Z
+DTSTAMP:20270106T000000Z
+SUMMARY:Teen Game Night
+DESCRIPTION:Video games\, board games\, and more! Invite your friends- open 
+ to anyone in grades 6 - 12.
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17382973
+URL:https://bccls.libcal.com/event/17382973
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270107T190000Z
 DTEND:20270107T213000Z
 DTSTAMP:20270107T000000Z
@@ -1685,6 +1650,21 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318784
 URL:https://bccls.libcal.com/event/17318784
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270110T190000Z
+DTEND:20270110T200000Z
+DTSTAMP:20270110T000000Z
+SUMMARY:Jump! Dance! Sing! with JP Arthur
+DESCRIPTION:Ages 0 - 6.\n\nChildren will count the strings on the guitar\, 
+ play their "air" guitars\, dance\, sing-a-long\, and help Mr. John write 
+ their very own version of "Wheels on the Bus" at this interactive concert. 
+ After the concert\, everyone will take a turn playing the guitar!
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-17807861
+URL:https://bccls.libcal.com/event/17807861
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270111T230000Z
@@ -1773,6 +1753,35 @@ UID:LibCal-10341-17318716
 URL:https://bccls.libcal.com/event/17318716
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270113T233000Z
+DTEND:20270114T003000Z
+DTSTAMP:20270113T000000Z
+SUMMARY:Teen Advisory Group
+DESCRIPTION:High school students: Be a library star & help shape teen 
+ services at the library. Earn volunteer hours for attending- new members 
+ always welcome! Teen Advisory Group meets in the library teen 
+ space.\n\nEmail teens@westorangelibrary.org \n\n\n
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18262347
+URL:https://bccls.libcal.com/event/18262347
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270114T160000Z
+DTEND:20270114T170000Z
+DTSTAMP:20270114T000000Z
+SUMMARY:Winter Special Sensory Frenzy
+DESCRIPTION:Discover the magic of learning through play with Exploration 
+ Stations. A sensory play program designed to engage toddlers and 
+ preschoolers from 1-5 years old in imaginative and educational activities. 
+ Promotes early literacy\, cognitive development and more.
+LOCATION:West Orange - Program Room\, West Orange Public Library
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Games
+UID:LibCal-10341-17668083
+URL:https://bccls.libcal.com/event/17668083
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
 DTSTAMP:20270114T000000Z
@@ -1783,6 +1792,22 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Games
 UID:LibCal-10341-17048694
 URL:https://bccls.libcal.com/event/17048694
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270115T160000Z
+DTEND:20270115T163000Z
+DTSTAMP:20270115T000000Z
+SUMMARY:Sign & Sing with Ms. Desiree
+DESCRIPTION:Join us for a fun and interactive music class that uses sign 
+ language! Learn basic American Sign\nLanguage (ASL) while we sing along to 
+ favorite songs and nursery rhymes. Move your body and\nplay with shaker 
+ eggs. Experience the joy of bubble play while we sing! For toddlers 
+ and\npreschoolers.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Special Event
+UID:LibCal-10341-17878156
+URL:https://bccls.libcal.com/event/17878156
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270116T190000Z
@@ -1851,6 +1876,20 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318142
 URL:https://bccls.libcal.com/event/17318142
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270119T210000Z
+DTEND:20270119T220000Z
+DTSTAMP:20270119T000000Z
+SUMMARY:Tween Scene: New Years Vision Boards
+DESCRIPTION:Get creative and make a vision board for 2027- materials 
+ provided by the library or bring photos you would like to include. Tween 
+ Scene is for anyone ages 9 - 12.\n\n
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Club
+UID:LibCal-10341-18129557
+URL:https://bccls.libcal.com/event/18129557
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270120T150000Z
@@ -1940,6 +1979,19 @@ UID:LibCal-10341-18052453
 URL:https://bccls.libcal.com/event/18052453
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270120T233000Z
+DTEND:20270121T003000Z
+DTSTAMP:20270120T000000Z
+SUMMARY:Teen Drawing Class
+DESCRIPTION:Get started and learn the fundamentals of drawing! Open to 
+ Grades 9 - 12.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18122519
+URL:https://bccls.libcal.com/event/18122519
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270121T190000Z
 DTEND:20270121T213000Z
 DTSTAMP:20270121T000000Z
@@ -1950,6 +2002,21 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Games
 UID:LibCal-10341-17048695
 URL:https://bccls.libcal.com/event/17048695
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270121T233000Z
+DTEND:20270122T013000Z
+DTSTAMP:20270121T000000Z
+SUMMARY:Artist Reception: J. Steven Patton
+DESCRIPTION:Meet exhibiting artist J. Steven Patton.\n\nViewing will take 
+ place in the gallery. Light refreshments will be available in the Literacy 
+ Room.\n\nBetween Shapes and Places will be on exhibit January 4 through 
+ February 28\, 2027.\n\n
+LOCATION:Literacy Room\, West Orange Public Library
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Special Event
+UID:LibCal-10341-18236158
+URL:https://bccls.libcal.com/event/18236158
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270122T160000Z
@@ -2098,6 +2165,19 @@ UID:LibCal-10341-17318718
 URL:https://bccls.libcal.com/event/17318718
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270127T233000Z
+DTEND:20270128T003000Z
+DTSTAMP:20270127T000000Z
+SUMMARY:Teen Plant Meetup
+DESCRIPTION:Calling all plant enthusiasts in grades 6 - 12: Do you like 
+ plants? Come talk about what plants should be in the library’s teen area! 
+ You'll get a chance to photograph and plan for a teen plant paradise!
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18127991
+URL:https://bccls.libcal.com/event/18127991
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270128T190000Z
 DTEND:20270128T213000Z
 DTSTAMP:20270128T000000Z
@@ -2108,6 +2188,18 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Games
 UID:LibCal-10341-17048696
 URL:https://bccls.libcal.com/event/17048696
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270130T190000Z
+DTEND:20270130T200000Z
+DTSTAMP:20270130T000000Z
+SUMMARY:New Years Notes
+DESCRIPTION:Write a note to yourself to open at the end of 2027! Children\, 
+ teens\, and families welcome- supplies provided.
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18149815
+URL:https://bccls.libcal.com/event/18149815
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270130T200000Z
@@ -3278,6 +3370,17 @@ UID:LibCal-10341-17048704
 URL:https://bccls.libcal.com/event/17048704
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+DTSTAMP:20270326T000000Z
+SUMMARY:CLOSED
+DESCRIPTION:
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18258372
+URL:https://bccls.libcal.com/event/18258372
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270327T190000Z
 DTEND:20270327T203000Z
 DTSTAMP:20270327T000000Z
@@ -3288,17 +3391,6 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318795
 URL:https://bccls.libcal.com/event/17318795
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
-DTSTAMP:20270328T000000Z
-SUMMARY:CLOSED-EASTER
-DESCRIPTION:
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17846016
-URL:https://bccls.libcal.com/event/17846016
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270329T130000Z
