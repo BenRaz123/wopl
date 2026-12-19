@@ -8,99 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261118T180000Z
-DTEND:20261118T190000Z
-DTSTAMP:20261118T000000Z
-SUMMARY:English Conversation Class
-DESCRIPTION:\n	Join this informal get-together for anyone who wants to 
- learn English\, improve their English or just listen to others enjoying 
- English conversation\n	Everyone is welcome\, regardless of their location\, 
- educational experience\, or background.\n	The conversation leader will help 
- everyone practice speaking in English through group social 
- interaction\n	Easy-to-read books in English will be introduced to improve 
- vocabulary and comprehension\n	Come for a friendly\, lively atmosphere and 
- get to know others who want to gain comfort with English 
- conversation.\n\n\nThis program will be held in the Literacy Room.
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:ESL
-UID:LibCal-10341-16094552
-URL:https://bccls.libcal.com/event/16094552
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261118T190000Z
-DTEND:20261118T203000Z
-DTSTAMP:20261118T000000Z
-SUMMARY:Learn English
-DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-16094647
-URL:https://bccls.libcal.com/event/16094647
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261118T190000Z
-DTEND:20261118T210000Z
-DTSTAMP:20261118T000000Z
-SUMMARY:Tech Talk
-DESCRIPTION:Welcome to Tech Talk. We offer the following:\n\n\n	2-hour 
- NorthStar Digital Literacy class\n	Assistance with your computer\, 
- smartphone\, tablet\, or other device\n	20-minute private sessions with 
- tech instructors\n\n\nPlease call the Reference Desk to make your 
- appointment: (973) 736-0196\n\nThis class meets in the Community Room while 
- the lower level is repaired. Unfortunately\, computer access is limited.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Technology
-UID:LibCal-10341-16034704
-URL:https://bccls.libcal.com/event/16034704
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261118T210000Z
-DTEND:20261118T220000Z
-DTSTAMP:20261118T000000Z
-SUMMARY:Sensory Frenzy Playtime
-DESCRIPTION:Explore different stimulating sensory filled stations. For 
- newborns - 5 years old.
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Games
-UID:LibCal-10341-17873256
-URL:https://bccls.libcal.com/event/17873256
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261118T223000Z
-DTEND:20261119T003000Z
-DTSTAMP:20261118T000000Z
-SUMMARY:Teen Dungeons & Dragons
-DESCRIPTION:For Grades 7 \n\nDice\, Characters\, and all Materials 
- provided!\n\nNo prior experience required- beginners to experts 
- welcome.\n\nA unique and self contained story: no prior or ongoing 
- attendance necessary!
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Club
-UID:LibCal-10341-17881005
-URL:https://bccls.libcal.com/event/17881005
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261118T230000Z
-DTEND:20261119T000000Z
-DTSTAMP:20261118T000000Z
-SUMMARY:Romance Book Club: Tropesick
-DESCRIPTION:Tropesick\nby Lauren Oakie (2026)\n\nTwo childhood neighbors\, 
- connected by a shared tragedy\, reunite to ghostwrite a love story for a 
- reclusive author and discover that dozens of classic romance tropes\, 
- including the ones they’re crafting on page\, are mysteriously playing 
- out in real life.\n\n
-LOCATION:Literacy Room\, West Orange Public Library
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Book Club
-UID:LibCal-10341-17807883
-URL:https://bccls.libcal.com/event/17807883
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261119T160000Z
 DTEND:20261119T163000Z
 DTSTAMP:20261119T000000Z
@@ -1585,7 +1492,7 @@ BEGIN:VEVENT
 DTSTART:20270108T180000Z
 DTEND:20270108T203000Z
 DTSTAMP:20270108T000000Z
-SUMMARY:First Friday Film: Sense and Sensibility (2026)
+SUMMARY:First Friday Film: Sense and Sensibility (2026) (PG)
 DESCRIPTION:Join us for a movie matinee on our first open Friday of the 
  month. Bag lunch provided by Toni's Kitchen.\n\n***\n\nSense and 
  Sensibility (2026)\nPG\, 2h 13m\n\nFeaturing: Daisy Edgar-Jones\, Esmé 
@@ -1780,36 +1687,6 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Special Event
 UID:LibCal-10341-17878156
 URL:https://bccls.libcal.com/event/17878156
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20270116T190000Z
-DTEND:20270116T203000Z
-DTSTAMP:20270116T000000Z
-SUMMARY:New Jersey: The Invention State
-DESCRIPTION:About the program\n\nFrom Thomas Edison to the ice cream cone\, 
- New Jersey has a long history of patents. Author Linda Barth will discuss 
- some wonderful\, useful\, fun\, and even silly inventions that have their 
- roots in New Jersey.\n\nMany people know about Edison's "invention factory" 
- in Menlo Park\, where he patented the phonograph\, the light bulb\, and 
- many other new ideas. But the Garden State has also given the world many 
- other remarkable ideas\, like sound and music in movies and the drive-in 
- theater. Jersey is home to the first blueberry plant and many tasty 
- treats\, including ice cream cones and M&Ms®. New Jersey is also where 
- many famous things in American life began\, like Bubble Wrap®\, the 
- beach\, Band-Aid®\, and even Major League Baseball. It would be very 
- difficult to live without the vacuum cleaner\, plastic\, and air 
- conditioning. The state is also where many important medical and surgical 
- improvements took place.\n\nThis program is part of the New Jersey Speaks 
- Lecture Series.\n\nAbout the presenter\n\nLinda Barth is a local history 
- and travel writer\, guide\, and retired schoolteacher. She is the author of 
- A History of Inventing in New Jersey: From Thomas Edison to the Ice Cream 
- Cone (Arcadia\, 2013) and is a contributor to the Encyclopedia of New 
- Jersey and Hidden New Jersey.\n\n
-LOCATION:West Orange - Community Room 1
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17739183
-URL:https://bccls.libcal.com/event/17739183
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270116T200000Z
@@ -2337,6 +2214,38 @@ UID:LibCal-10341-17048697
 URL:https://bccls.libcal.com/event/17048697
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270204T233000Z
+DTEND:20270205T013000Z
+DTSTAMP:20270204T000000Z
+SUMMARY:Adult Game Night
+DESCRIPTION:Looking for a place to play or people to play with? Drop by for 
+ some fun & friendly competition. A selection of board and card games will 
+ be available & feel free to bring your own as well.
+LOCATION:Literacy Room\, West Orange Public Library
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Craft, Games
+UID:LibCal-10341-18092332
+URL:https://bccls.libcal.com/event/18092332
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270205T180000Z
+DTEND:20270205T203000Z
+DTSTAMP:20270205T000000Z
+SUMMARY:First Friday Film: Solo Mio (PG)
+DESCRIPTION:Join us for a movie matinee on our first open Friday of the 
+ month. Bag lunch provided by Toni's Kitchen.\n\n***\n\nSolo Mio 
+ (2026)\nPG\, 1h 40m\n\nFeaturing: Kevin James\, Nicole Grimaudo\nDirected 
+ by: Charles & Daniel Kinnane\n\nLeft heartbroken in Rome\, a stranded groom 
+ finds his ruined honeymoon transformed by a determined local and a few 
+ meddling travelers-proving that sometimes heartbreak is only the beginning. 
+ --IMDB\n\n
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18092323
+URL:https://bccls.libcal.com/event/18092323
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270206T200000Z
 DTEND:20270206T213000Z
 DTSTAMP:20270206T000000Z
@@ -2347,6 +2256,24 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318788
 URL:https://bccls.libcal.com/event/17318788
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270207T190000Z
+DTEND:20270207T203000Z
+DTSTAMP:20270207T000000Z
+SUMMARY:Needle Felted Sweater Embellishments
+DESCRIPTION:Adult Workshop with Reilly Grant\, Clover Folk Studio\n\nHave a 
+ sweater or winter hat in need of mending? Want to add some character to a 
+ scarf in your closet? Come learn how to embellish with the meditative 
+ practice of needle felting with Clover Folk Studio!\n\nBring your own wool 
+ or wool-blend items to repair and embellish. \n\n**Registration is 
+ required. The registration list will open two weeks before the program 
+ date.
+LOCATION:West Orange - Community Room 1\, West Orange Public Library
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18109909
+URL:https://bccls.libcal.com/event/18109909
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270208T140000Z
@@ -2642,6 +2569,27 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318790
 URL:https://bccls.libcal.com/event/17318790
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270221T190000Z
+DTEND:20270221T210000Z
+DTSTAMP:20270221T000000Z
+SUMMARY:Patterns of Heritage: Statement Jewelry Workshop
+DESCRIPTION:Adult Craft Workshop with Phoebe King\n\nWear your 
+ story.\n\nInspired by the rich tradition of beadwork and pattern across the 
+ African diaspora\, this workshop begins with the art of the veneer: a 
+ hand-designed sheet of patterned clay where you'll layer color\, line and 
+ shape into a design that is entirely your own. You'll then cut and shape 
+ your veneer into beads and pendants\, and finish them with gold or silver 
+ findings into a statement necklace or earrings you'll be proud to wear and 
+ share.\n\nNo experience needed\, and all materials are 
+ provided.\n**Registration is required. The registration list will open two 
+ weeks before the program date.
+LOCATION:West Orange - Community Room 1\, West Orange Public Library
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Craft
+UID:LibCal-10341-18208746
+URL:https://bccls.libcal.com/event/18208746
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270222T140000Z
