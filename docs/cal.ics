@@ -8,43 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261119T160000Z
-DTEND:20261119T163000Z
-DTSTAMP:20261119T000000Z
-SUMMARY:Tumbling Tots Storytime
-DESCRIPTION: A story time filled with rhymes\, music and movement\, early 
- language development for caregivers & children ages 2-5.
-LOCATION:West Orange - Community Room 1
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Story Time
-UID:LibCal-10341-17112538
-URL:https://bccls.libcal.com/event/17112538
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261119T190000Z
-DTEND:20261119T213000Z
-DTSTAMP:20261119T000000Z
-SUMMARY:Drop-in Mahjong
-DESCRIPTION:
-LOCATION:Literacy Room\, West Orange Public Library
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Games
-UID:LibCal-10341-17048686
-URL:https://bccls.libcal.com/event/17048686
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261119T213000Z
-DTEND:20261119T220000Z
-DTSTAMP:20261119T000000Z
-SUMMARY:Super Science
-DESCRIPTION:Join us for hands on science activities\, learning\, and fun!
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17664778
-URL:https://bccls.libcal.com/event/17664778
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261120T160000Z
 DTEND:20261120T170000Z
 DTSTAMP:20261120T000000Z
@@ -7450,6 +7413,21 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318833
 URL:https://bccls.libcal.com/event/17318833
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271220T230000Z
+DTEND:20271221T000000Z
+DTSTAMP:20271220T000000Z
+SUMMARY:Rosetta Stone Language Lab
+DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
+ language learning software is available for free with your library card. 
+ Find a program specifically tailored to your learning style and strengthen 
+ your language skills for travel\, work\, or fun.
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318190
+URL:https://bccls.libcal.com/event/17318190
 END:VEVENT
 
 END:VCALENDAR
