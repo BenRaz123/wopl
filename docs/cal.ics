@@ -8,39 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261120T160000Z
-DTEND:20261120T170000Z
-DTSTAMP:20261120T000000Z
-SUMMARY:November Book Club: London Falling
-DESCRIPTION:A book club for adults who want to read in community. We meet 
- one Friday morning a month to chat about a title we read in 
- common.\n\n--\nNonfiction November\n\nLONDON FALLING: A MYSTERIOUS DEATH IN 
- A GILDED CITY AND A FAMILY'S SEARCH FOR TRUTH\nby Patrick Radden Keefe 
- (2026)\n\nA London family devastated by the death of their teen son 
- discovers that he had been posing as the son of a Russian oligarch\, in 
- this riveting work of narrative nonfiction by New Yorker reporter Patrick 
- Radden Keefe.\n\nCopies will be available at the Circulation Desk starting 
- October 23.
-LOCATION:Literacy Room\, West Orange Public Library
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Book Club
-UID:LibCal-10341-17302632
-URL:https://bccls.libcal.com/event/17302632
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261120T210000Z
-DTEND:20261120T220000Z
-DTSTAMP:20261120T000000Z
-SUMMARY:CANCELLED Read to a Therapy Dog
-DESCRIPTION:All ages can come read to a therapy dog and build reading 
- skills & confidence.
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Special Event
-UID:LibCal-10341-17873340
-URL:https://bccls.libcal.com/event/17873340
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261121T163000Z
 DTEND:20261121T183000Z
 DTSTAMP:20261121T000000Z
@@ -1662,6 +1629,21 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318785
 URL:https://bccls.libcal.com/event/17318785
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270117T190000Z
+DTEND:20270117T210000Z
+DTSTAMP:20270117T000000Z
+SUMMARY:Teens Teach: Tree Art presented by WO Reworks
+DESCRIPTION:Come to make Tree Art and learn about the artistic concept of 
+ warm and cool colors with high schools instructors Noah and Anya! Organized 
+ by West Orange WO Reworks\, a student-led group dedicated to providing 
+ accessible and enjoyable art projects for all.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18283021
+URL:https://bccls.libcal.com/event/18283021
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270118
