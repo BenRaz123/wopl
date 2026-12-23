@@ -8,60 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261122T190000Z
-DTEND:20261122T203000Z
-DTSTAMP:20261122T000000Z
-SUMMARY:Introduction to Spinning Wool
-DESCRIPTION:An America 250 Program\n\nTake a step back in time and learn 
- how to spin wool with fiber artist Reilly Grant of Clover Folk Studio. 
- \n\nThis hands-on class will teach you about fiber arts from sheep to 
- shawl\, including the role that spinning has played in various chapters of 
- United States history. Join us to learn how to prepare wool for spinning\, 
- watch a demonstration on a spinning wheel\, and get the chance to try for 
- yourself.\n\nThis workshop is for adults. No experience necessary\, and all 
- supplies and tools will be provided. While participants will engage in 
- hands-on practice\, they will not be creating a project to take home. 
- \n\nRegistration is required.
-LOCATION:West Orange - Community Room 1\, West Orange Public Library
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Craft
-UID:LibCal-10341-17302649
-URL:https://bccls.libcal.com/event/17302649
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261122T190000Z
-DTEND:20261122T210000Z
-DTSTAMP:20261122T000000Z
-SUMMARY:Teens Teach: Lava Lamps presented by WO Reworks
-DESCRIPTION:Come to make DIY lava lamps and learn about the artistic 
- concept of complementary and analogous colors with high schools instructors 
- Noah and Anya! Organized by West Orange WO Reworks\, a student-led group 
- dedicated to providing accessible and enjoyable art projects for all. 
- Please Register at this link
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17882731
-URL:https://bccls.libcal.com/event/17882731
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261122T200000Z
-DTEND:20261122T210000Z
-DTSTAMP:20261122T000000Z
-SUMMARY:One in Math
-DESCRIPTION:Free K-3rd Math Program\n\nUtilizes self-paced\, structured 
- curriculum\n\nDesigned to overcome math anxiety and build 
- self-confidence\n\nTaught by trained high school students.\n\nPlease 
- register for the West Orange Class at 
- https://oneinmath.com/register-student/\n\nThis program meets weekly 
- September 13th - November 22nd.
-LOCATION:West Orange - Community Room 2
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17254491
-URL:https://bccls.libcal.com/event/17254491
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261123T230000Z
 DTEND:20261124T000000Z
 DTSTAMP:20261123T000000Z
