@@ -8,21 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261123T230000Z
-DTEND:20261124T000000Z
-DTSTAMP:20261123T000000Z
-SUMMARY:Rosetta Stone Language Lab
-DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
- language learning software is available for free with your library card. 
- Find a program specifically tailored to your learning style and strengthen 
- your language skills for travel\, work\, or fun.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-16094981
-URL:https://bccls.libcal.com/event/16094981
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261124T160000Z
 DTEND:20261124T163000Z
 DTSTAMP:20261124T000000Z
@@ -1298,6 +1283,19 @@ UID:LibCal-10341-17318715
 URL:https://bccls.libcal.com/event/17318715
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270106T210000Z
+DTEND:20270106T220000Z
+DTSTAMP:20270106T000000Z
+SUMMARY:Sensory Frenzy Playtime
+DESCRIPTION:Stimulate your child’s mind from newborn - 5 years old 
+ through various sensory activities.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Games
+UID:LibCal-10341-18140740
+URL:https://bccls.libcal.com/event/18140740
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270107T000000Z
 DTEND:20270107T010000Z
 DTSTAMP:20270106T000000Z
@@ -1321,6 +1319,18 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Games
 UID:LibCal-10341-17048693
 URL:https://bccls.libcal.com/event/17048693
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270107T213000Z
+DTEND:20270107T220000Z
+DTSTAMP:20270107T000000Z
+SUMMARY:Super Science
+DESCRIPTION:Join us for hands on science activities\, learning\, and fun!
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18304290
+URL:https://bccls.libcal.com/event/18304290
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270107T233000Z
@@ -1355,6 +1365,18 @@ UID:LibCal-10341-18027339
 URL:https://bccls.libcal.com/event/18027339
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270108T210000Z
+DTEND:20270108T220000Z
+DTSTAMP:20270108T000000Z
+SUMMARY:Board Games
+DESCRIPTION:Children 3  can play various board games & puzzles.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Games
+UID:LibCal-10341-18329563
+URL:https://bccls.libcal.com/event/18329563
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270109T163000Z
 DTEND:20270109T183000Z
 DTSTAMP:20270109T000000Z
@@ -1366,6 +1388,24 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-18321607
 URL:https://bccls.libcal.com/event/18321607
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270109T180000Z
+DTEND:20270109T190000Z
+DTSTAMP:20270109T000000Z
+SUMMARY:Teens Teach: Cursive Club- Please Register
+DESCRIPTION:Registration Required- Sign up at: 
+ https://docs.google.com/forms/d/e/1FAIpQLSeHqzfDMrAg5P28fqg1fF2BxZQkf5gzc8cru3Try_OY2HFALA/closedform\n\n 
+ \n\nHigh School Student Modesola will teach students 
+ cursive!\n\n\n	\n	Learn lowercase   uppercase cursive\n	\n	\n	Connect 
+ letters into words\n	\n	\n	Create your signature\n	\n	\n	Improve 
+ handwriting   fine motor skills\n	\n\n\nBest for ages 6 -10. This club 
+ meets on Saturdays January 9th\, 16th\, 23rd\, and February 6th.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18325235
+URL:https://bccls.libcal.com/event/18325235
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270109T200000Z
@@ -1393,6 +1433,18 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Story Time
 UID:LibCal-10341-17807861
 URL:https://bccls.libcal.com/event/17807861
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270111T210000Z
+DTEND:20270111T220000Z
+DTSTAMP:20270111T000000Z
+SUMMARY:Lego Mania
+DESCRIPTION:Come create something new or old out of Legos! For children 6
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Games
+UID:LibCal-10341-18140819
+URL:https://bccls.libcal.com/event/18140819
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270111T230000Z
@@ -1493,6 +1545,18 @@ UID:LibCal-10341-17318716
 URL:https://bccls.libcal.com/event/17318716
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270113T210000Z
+DTEND:20270113T220000Z
+DTSTAMP:20270113T000000Z
+SUMMARY:Tween Game Hour
+DESCRIPTION:Join us afterschool for an hour of video games! Open to ages 9
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18153654
+URL:https://bccls.libcal.com/event/18153654
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270113T233000Z
 DTEND:20270114T003000Z
 DTSTAMP:20270113T000000Z
@@ -1534,6 +1598,18 @@ UID:LibCal-10341-17048694
 URL:https://bccls.libcal.com/event/17048694
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270114T213000Z
+DTEND:20270114T220000Z
+DTSTAMP:20270114T000000Z
+SUMMARY:Super Science
+DESCRIPTION:Join us for hands on science activities\, learning\, and fun!
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18304292
+URL:https://bccls.libcal.com/event/18304292
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270115T160000Z
 DTEND:20270115T163000Z
 DTSTAMP:20270115T000000Z
@@ -1550,6 +1626,32 @@ UID:LibCal-10341-17878156
 URL:https://bccls.libcal.com/event/17878156
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270115T210000Z
+DTEND:20270115T220000Z
+DTSTAMP:20270115T000000Z
+SUMMARY:Read to a Therapy Dog
+DESCRIPTION:All ages can come read to a therapy dog and build reading 
+ skills & confidence.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Special Event
+UID:LibCal-10341-18144773
+URL:https://bccls.libcal.com/event/18144773
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270116T160000Z
+DTEND:20270116T170000Z
+DTSTAMP:20270116T000000Z
+SUMMARY:Wiggle & Giggle with Ms. Bee
+DESCRIPTION:Join Ms. Bee for an interactive class filled with music & 
+ movement for children 0-6 years old.
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Special Event
+UID:LibCal-10341-18324731
+URL:https://bccls.libcal.com/event/18324731
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270116T163000Z
 DTEND:20270116T183000Z
 DTSTAMP:20270116T000000Z
@@ -1561,6 +1663,24 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-18321608
 URL:https://bccls.libcal.com/event/18321608
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270116T180000Z
+DTEND:20270116T190000Z
+DTSTAMP:20270116T000000Z
+SUMMARY:Teens Teach: Cursive Club- Please Register
+DESCRIPTION:Registration Required- Sign up at: 
+ https://docs.google.com/forms/d/e/1FAIpQLSeHqzfDMrAg5P28fqg1fF2BxZQkf5gzc8cru3Try_OY2HFALA/closedform\n\n 
+ \n\nHigh School Student Modesola will teach students 
+ cursive!\n\n\n	\n	Learn lowercase   uppercase cursive\n	\n	\n	Connect 
+ letters into words\n	\n	\n	Create your signature\n	\n	\n	Improve 
+ handwriting   fine motor skills\n	\n\n\nBest for ages 6 -10. This club 
+ meets on Saturdays January 9th\, 16th\, 23rd\, and February 6th.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18325251
+URL:https://bccls.libcal.com/event/18325251
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270116T200000Z
@@ -1614,6 +1734,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318142
 URL:https://bccls.libcal.com/event/17318142
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270119T160000Z
+DTEND:20270119T163000Z
+DTSTAMP:20270119T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142105
+URL:https://bccls.libcal.com/event/18142105
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270119T210000Z
@@ -1701,6 +1834,19 @@ UID:LibCal-10341-17318717
 URL:https://bccls.libcal.com/event/17318717
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270120T210000Z
+DTEND:20270120T220000Z
+DTSTAMP:20270120T000000Z
+SUMMARY:Sensory Frenzy Playtime
+DESCRIPTION:Stimulate your child’s mind from newborn - 5 years old 
+ through various sensory activities.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Games
+UID:LibCal-10341-18140762
+URL:https://bccls.libcal.com/event/18140762
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270120T230000Z
 DTEND:20270121T000000Z
 DTSTAMP:20270120T000000Z
@@ -1730,6 +1876,19 @@ UID:LibCal-10341-18122519
 URL:https://bccls.libcal.com/event/18122519
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270121T160000Z
+DTEND:20270121T163000Z
+DTSTAMP:20270121T000000Z
+SUMMARY:Tumbling Tots Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 2-5.
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142370
+URL:https://bccls.libcal.com/event/18142370
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270121T190000Z
 DTEND:20270121T213000Z
 DTSTAMP:20270121T000000Z
@@ -1740,6 +1899,18 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Games
 UID:LibCal-10341-17048695
 URL:https://bccls.libcal.com/event/17048695
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270121T213000Z
+DTEND:20270121T220000Z
+DTSTAMP:20270121T000000Z
+SUMMARY:Super Science
+DESCRIPTION:Join us for hands on science activities\, learning\, and fun!
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18304299
+URL:https://bccls.libcal.com/event/18304299
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270121T233000Z
@@ -1774,6 +1945,36 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Book Club
 UID:LibCal-10341-18029441
 URL:https://bccls.libcal.com/event/18029441
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270122T210000Z
+DTEND:20270122T220000Z
+DTSTAMP:20270122T000000Z
+SUMMARY:Board Games
+DESCRIPTION:Children 3  can play various board games & puzzles.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Games
+UID:LibCal-10341-18329571
+URL:https://bccls.libcal.com/event/18329571
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270123T180000Z
+DTEND:20270123T190000Z
+DTSTAMP:20270123T000000Z
+SUMMARY:Teens Teach: Cursive Club- Please Register
+DESCRIPTION:Registration Required- Sign up at: 
+ https://docs.google.com/forms/d/e/1FAIpQLSeHqzfDMrAg5P28fqg1fF2BxZQkf5gzc8cru3Try_OY2HFALA/closedform\n\n 
+ \n\nHigh School Student Modesola will teach students 
+ cursive!\n\n\n	\n	Learn lowercase   uppercase cursive\n	\n	\n	Connect 
+ letters into words\n	\n	\n	Create your signature\n	\n	\n	Improve 
+ handwriting   fine motor skills\n	\n\n\nBest for ages 6 -10. This club 
+ meets on Saturdays January 9th\, 16th\, 23rd\, and February 6th.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18325264
+URL:https://bccls.libcal.com/event/18325264
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270123T200000Z
@@ -1817,6 +2018,18 @@ UID:LibCal-10341-17849583
 URL:https://bccls.libcal.com/event/17849583
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20270125T000000Z
+SUMMARY:Take Home Craft: Clay Snowman
+DESCRIPTION:Stop by the Youth Services Department to grab a craft to take 
+ home and make with a caregiver.
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18155052
+URL:https://bccls.libcal.com/event/18155052
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270125T230000Z
 DTEND:20270126T000000Z
 DTSTAMP:20270125T000000Z
@@ -1830,6 +2043,31 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318143
 URL:https://bccls.libcal.com/event/17318143
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270125T233000Z
+DTEND:20270126T000000Z
+DTSTAMP:20270125T000000Z
+SUMMARY:Pajama Storytime
+DESCRIPTION:Join us in the evening for a cozy storytime session! Pajamas 
+ encouraged but not required. For children and families.\n\n
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18153645
+URL:https://bccls.libcal.com/event/18153645
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270126T160000Z
+DTEND:20270126T163000Z
+DTSTAMP:20270126T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142106
+URL:https://bccls.libcal.com/event/18142106
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270127T150000Z
@@ -1916,6 +2154,19 @@ UID:LibCal-10341-18127991
 URL:https://bccls.libcal.com/event/18127991
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270128T160000Z
+DTEND:20270128T163000Z
+DTSTAMP:20270128T000000Z
+SUMMARY:Tumbling Tots Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 2-5.
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142371
+URL:https://bccls.libcal.com/event/18142371
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270128T190000Z
 DTEND:20270128T213000Z
 DTSTAMP:20270128T000000Z
@@ -1926,6 +2177,18 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Games
 UID:LibCal-10341-17048696
 URL:https://bccls.libcal.com/event/17048696
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270128T213000Z
+DTEND:20270128T220000Z
+DTSTAMP:20270128T000000Z
+SUMMARY:Super Science
+DESCRIPTION:Join us for hands on science activities\, learning\, and fun!
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18304310
+URL:https://bccls.libcal.com/event/18304310
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270130T190000Z
@@ -2002,6 +2265,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318144
 URL:https://bccls.libcal.com/event/17318144
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270202T160000Z
+DTEND:20270202T163000Z
+DTSTAMP:20270202T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142107
+URL:https://bccls.libcal.com/event/18142107
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270203T140000Z
@@ -2089,6 +2365,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Technology
 UID:LibCal-10341-17318719
 URL:https://bccls.libcal.com/event/17318719
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270204T160000Z
+DTEND:20270204T163000Z
+DTSTAMP:20270204T000000Z
+SUMMARY:Tumbling Tots Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 2-5.
+LOCATION:West Orange - Community Room 1
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142372
+URL:https://bccls.libcal.com/event/18142372
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270204T190000Z
@@ -2194,6 +2483,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318145
 URL:https://bccls.libcal.com/event/17318145
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270209T160000Z
+DTEND:20270209T163000Z
+DTSTAMP:20270209T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142108
+URL:https://bccls.libcal.com/event/18142108
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270210T140000Z
@@ -2347,6 +2649,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318146
 URL:https://bccls.libcal.com/event/17318146
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270216T160000Z
+DTEND:20270216T163000Z
+DTSTAMP:20270216T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142109
+URL:https://bccls.libcal.com/event/18142109
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270217T140000Z
@@ -2512,6 +2827,19 @@ UID:LibCal-10341-17318147
 URL:https://bccls.libcal.com/event/17318147
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270223T160000Z
+DTEND:20270223T163000Z
+DTSTAMP:20270223T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142110
+URL:https://bccls.libcal.com/event/18142110
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270224T140000Z
 DTEND:20270224T190000Z
 DTSTAMP:20270224T000000Z
@@ -2652,6 +2980,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318148
 URL:https://bccls.libcal.com/event/17318148
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270302T160000Z
+DTEND:20270302T163000Z
+DTSTAMP:20270302T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142111
+URL:https://bccls.libcal.com/event/18142111
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270303T140000Z
@@ -2796,6 +3137,19 @@ UID:LibCal-10341-17318149
 URL:https://bccls.libcal.com/event/17318149
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270309T160000Z
+DTEND:20270309T163000Z
+DTSTAMP:20270309T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142112
+URL:https://bccls.libcal.com/event/18142112
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270310T140000Z
 DTEND:20270310T190000Z
 DTSTAMP:20270310T000000Z
@@ -2938,6 +3292,19 @@ UID:LibCal-10341-17318150
 URL:https://bccls.libcal.com/event/17318150
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270316T150000Z
+DTEND:20270316T153000Z
+DTSTAMP:20270316T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142113
+URL:https://bccls.libcal.com/event/18142113
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270317T130000Z
 DTEND:20270317T180000Z
 DTSTAMP:20270317T000000Z
@@ -3078,6 +3445,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318151
 URL:https://bccls.libcal.com/event/17318151
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270323T150000Z
+DTEND:20270323T153000Z
+DTSTAMP:20270323T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142114
+URL:https://bccls.libcal.com/event/18142114
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270324T130000Z
@@ -3233,6 +3613,19 @@ UID:LibCal-10341-17318152
 URL:https://bccls.libcal.com/event/17318152
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270330T150000Z
+DTEND:20270330T153000Z
+DTSTAMP:20270330T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142115
+URL:https://bccls.libcal.com/event/18142115
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270331T130000Z
 DTEND:20270331T180000Z
 DTSTAMP:20270331T000000Z
@@ -3373,6 +3766,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318153
 URL:https://bccls.libcal.com/event/17318153
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270406T150000Z
+DTEND:20270406T153000Z
+DTSTAMP:20270406T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142116
+URL:https://bccls.libcal.com/event/18142116
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270407T130000Z
@@ -3517,6 +3923,19 @@ UID:LibCal-10341-17318154
 URL:https://bccls.libcal.com/event/17318154
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270413T150000Z
+DTEND:20270413T153000Z
+DTSTAMP:20270413T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142117
+URL:https://bccls.libcal.com/event/18142117
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270414T130000Z
 DTEND:20270414T180000Z
 DTSTAMP:20270414T000000Z
@@ -3643,6 +4062,19 @@ UID:LibCal-10341-17318155
 URL:https://bccls.libcal.com/event/17318155
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270420T150000Z
+DTEND:20270420T153000Z
+DTSTAMP:20270420T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142118
+URL:https://bccls.libcal.com/event/18142118
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270421T140000Z
 DTEND:20270421T170000Z
 DTSTAMP:20270421T000000Z
@@ -3751,6 +4183,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318156
 URL:https://bccls.libcal.com/event/17318156
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270427T150000Z
+DTEND:20270427T153000Z
+DTSTAMP:20270427T000000Z
+SUMMARY:Babies & Giggles Storytime
+DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
+ language development for caregivers & children ages 0-2.
+LOCATION:West Orange - Community Room 2
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Story Time
+UID:LibCal-10341-18142119
+URL:https://bccls.libcal.com/event/18142119
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270428T140000Z
@@ -7229,202 +7674,6 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Technology
 UID:LibCal-10341-17318763
 URL:https://bccls.libcal.com/event/17318763
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271211T200000Z
-DTEND:20271211T213000Z
-DTSTAMP:20271211T000000Z
-SUMMARY:Learn English
-DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17318832
-URL:https://bccls.libcal.com/event/17318832
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271213T230000Z
-DTEND:20271214T000000Z
-DTSTAMP:20271213T000000Z
-SUMMARY:Rosetta Stone Language Lab
-DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
- language learning software is available for free with your library card. 
- Find a program specifically tailored to your learning style and strengthen 
- your language skills for travel\, work\, or fun.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17318189
-URL:https://bccls.libcal.com/event/17318189
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271215T150000Z
-DTEND:20271215T180000Z
-DTSTAMP:20271215T000000Z
-SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
- known as SCORE\, offers entrepreneurs free\, confidential drop in business 
- mentoring. SCORE mentors are experts in entrepreneurship and business 
- operations who volunteer their time to share their expertise with small 
- business clients. Whether you’re starting a business\, growing an 
- existing company\, or planning your next move\, SCORE provides the guidance 
- and tools to help you succeed.\n\n\n\n 
- \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
- Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
- and move your business forward with expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17931770
-URL:https://bccls.libcal.com/event/17931770
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271215T180000Z
-DTEND:20271215T190000Z
-DTSTAMP:20271215T000000Z
-SUMMARY:English Conversation Class
-DESCRIPTION:\n	Join this informal get-together for anyone who wants to 
- learn English\, improve their English or just listen to others enjoying 
- English conversation\n	Everyone is welcome\, regardless of their location\, 
- educational experience\, or background.\n	The conversation leader will help 
- everyone practice speaking in English through group social 
- interaction\n	Easy-to-read books in English will be introduced to improve 
- vocabulary and comprehension\n	Come for a friendly\, lively atmosphere and 
- get to know others who want to gain comfort with English 
- conversation.\n\n\nThis program will be held in the Literacy Room.
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:ESL
-UID:LibCal-10341-17318618
-URL:https://bccls.libcal.com/event/17318618
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271215T190000Z
-DTEND:20271215T203000Z
-DTSTAMP:20271215T000000Z
-SUMMARY:Learn English
-DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17318694
-URL:https://bccls.libcal.com/event/17318694
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271215T190000Z
-DTEND:20271215T210000Z
-DTSTAMP:20271215T000000Z
-SUMMARY:Tech Talk
-DESCRIPTION:Welcome to Tech Talk. We offer the following:\n\n\n	2-hour 
- NorthStar Digital Literacy class\n	Assistance with your computer\, 
- smartphone\, tablet\, or other device\n	20-minute private sessions with 
- tech instructors\n\n\nPlease call the Reference Desk to make your 
- appointment: (973) 736-0196\n\nThis class meets in the Community Room while 
- the lower level is repaired. Unfortunately\, computer access is limited.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Technology
-UID:LibCal-10341-17318764
-URL:https://bccls.libcal.com/event/17318764
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271218T200000Z
-DTEND:20271218T213000Z
-DTSTAMP:20271218T000000Z
-SUMMARY:Learn English
-DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17318833
-URL:https://bccls.libcal.com/event/17318833
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271220T230000Z
-DTEND:20271221T000000Z
-DTSTAMP:20271220T000000Z
-SUMMARY:Rosetta Stone Language Lab
-DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
- language learning software is available for free with your library card. 
- Find a program specifically tailored to your learning style and strengthen 
- your language skills for travel\, work\, or fun.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17318190
-URL:https://bccls.libcal.com/event/17318190
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271222T150000Z
-DTEND:20271222T180000Z
-DTSTAMP:20271222T000000Z
-SUMMARY:SCORE Business Mentoring
-DESCRIPTION:\n\n\n\n\n\n\nThe Service Corps of Retired Executives\, now 
- known as SCORE\, offers entrepreneurs free\, confidential drop in business 
- mentoring. SCORE mentors are experts in entrepreneurship and business 
- operations who volunteer their time to share their expertise with small 
- business clients. Whether you’re starting a business\, growing an 
- existing company\, or planning your next move\, SCORE provides the guidance 
- and tools to help you succeed.\n\n\n\n 
- \n\n\n\n\nhttps://www.score.org/nj/metro-nj/\n\n\n\n5 Steps for 
- Mentoring\n\n\n\n\nFollow five simple steps to connect with a SCORE mentor 
- and move your business forward with expert 
- guidance.\n\nhttps://www.score.org/how-mentoring-works/\n\n
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17931771
-URL:https://bccls.libcal.com/event/17931771
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271222T180000Z
-DTEND:20271222T190000Z
-DTSTAMP:20271222T000000Z
-SUMMARY:English Conversation Class
-DESCRIPTION:\n	Join this informal get-together for anyone who wants to 
- learn English\, improve their English or just listen to others enjoying 
- English conversation\n	Everyone is welcome\, regardless of their location\, 
- educational experience\, or background.\n	The conversation leader will help 
- everyone practice speaking in English through group social 
- interaction\n	Easy-to-read books in English will be introduced to improve 
- vocabulary and comprehension\n	Come for a friendly\, lively atmosphere and 
- get to know others who want to gain comfort with English 
- conversation.\n\n\nThis program will be held in the Literacy Room.
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:ESL
-UID:LibCal-10341-17318619
-URL:https://bccls.libcal.com/event/17318619
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271222T190000Z
-DTEND:20271222T203000Z
-DTSTAMP:20271222T000000Z
-SUMMARY:Learn English
-DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
-LOCATION:Literacy Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17318695
-URL:https://bccls.libcal.com/event/17318695
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271222T190000Z
-DTEND:20271222T210000Z
-DTSTAMP:20271222T000000Z
-SUMMARY:Tech Talk
-DESCRIPTION:Welcome to Tech Talk. We offer the following:\n\n\n	2-hour 
- NorthStar Digital Literacy class\n	Assistance with your computer\, 
- smartphone\, tablet\, or other device\n	20-minute private sessions with 
- tech instructors\n\n\nPlease call the Reference Desk to make your 
- appointment: (973) 736-0196\n\nThis class meets in the Community Room while 
- the lower level is repaired. Unfortunately\, computer access is limited.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Technology
-UID:LibCal-10341-17318765
-URL:https://bccls.libcal.com/event/17318765
 END:VEVENT
 
 END:VCALENDAR
