@@ -8,32 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261124T160000Z
-DTEND:20261124T163000Z
-DTSTAMP:20261124T000000Z
-SUMMARY:Babies & Giggles Storytime
-DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
- language development for caregivers & children ages 0-2.
-LOCATION:West Orange - Community Room 2
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Story Time
-UID:LibCal-10341-17112522
-URL:https://bccls.libcal.com/event/17112522
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261124T210000Z
-DTEND:20261124T220000Z
-DTSTAMP:20261124T000000Z
-SUMMARY:Tween Scene: Slime!
-DESCRIPTION:Ages 9 - 12: Make Fall themed slime! Supplies provided.\n\n 
- \n\n
-LOCATION:West Orange - Program Room
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17881059
-URL:https://bccls.libcal.com/event/17881059
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 DTSTAMP:20261125T000000Z
@@ -7674,6 +7648,33 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Technology
 UID:LibCal-10341-17318763
 URL:https://bccls.libcal.com/event/17318763
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271211T200000Z
+DTEND:20271211T213000Z
+DTSTAMP:20271211T000000Z
+SUMMARY:Learn English
+DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
+LOCATION:Literacy Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318832
+URL:https://bccls.libcal.com/event/17318832
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271213T230000Z
+DTEND:20271214T000000Z
+DTSTAMP:20271213T000000Z
+SUMMARY:Rosetta Stone Language Lab
+DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
+ language learning software is available for free with your library card. 
+ Find a program specifically tailored to your learning style and strengthen 
+ your language skills for travel\, work\, or fun.
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318189
+URL:https://bccls.libcal.com/event/17318189
 END:VEVENT
 
 END:VCALENDAR
