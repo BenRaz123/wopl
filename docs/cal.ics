@@ -8,29 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-DTSTAMP:20261126T000000Z
-SUMMARY:CLOSED
-DESCRIPTION:
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-15877894
-URL:https://bccls.libcal.com/event/15877894
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261126T190000Z
-DTEND:20261126T213000Z
-DTSTAMP:20261126T000000Z
-SUMMARY:Drop-in Mahjong
-DESCRIPTION:
-LOCATION:Literacy Room\, West Orange Public Library
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Games
-UID:LibCal-10341-17048687
-URL:https://bccls.libcal.com/event/17048687
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261128T163000Z
 DTEND:20261128T183000Z
 DTSTAMP:20261128T000000Z
@@ -7686,6 +7663,33 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Technology
 UID:LibCal-10341-17318764
 URL:https://bccls.libcal.com/event/17318764
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271218T200000Z
+DTEND:20271218T213000Z
+DTSTAMP:20271218T000000Z
+SUMMARY:Learn English
+DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
+LOCATION:Literacy Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318833
+URL:https://bccls.libcal.com/event/17318833
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271220T230000Z
+DTEND:20271221T000000Z
+DTSTAMP:20271220T000000Z
+SUMMARY:Rosetta Stone Language Lab
+DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
+ language learning software is available for free with your library card. 
+ Find a program specifically tailored to your learning style and strengthen 
+ your language skills for travel\, work\, or fun.
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318190
+URL:https://bccls.libcal.com/event/17318190
 END:VEVENT
 
 END:VCALENDAR
