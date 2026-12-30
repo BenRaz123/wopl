@@ -967,6 +967,7 @@ DTEND:20261230T203000Z
 DTSTAMP:20261230T000000Z
 SUMMARY:Learn English
 DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
+LOCATION:Literacy Room
 ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318644
@@ -1853,35 +1854,6 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318786
 URL:https://bccls.libcal.com/event/17318786
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20270124T190000Z
-DTEND:20270124T200000Z
-DTSTAMP:20270124T000000Z
-SUMMARY:The FrostKings
-DESCRIPTION:\n\nThe FrostKings are a group hailing from the Northern Jersey 
- region that plays swing\, blues\, and R&B. Having performed at numerous 
- festivals and venues throughout the years\, The FrostKings are well-known 
- to music lovers in the region. The FrostKings are equally at home playing 
- swinging shuffles\, slow blues\, or full-tilt boogies\, drawing inspiration 
- from the West Coast swing of Louis Jordan and T-Bone Walker\, the classic 
- blues of Luther "Guitar Jr." Johnson\, B.B. King\, Eddie "Clean Head" 
- Vinson\, and Muddy Waters\, as well as the R&B of Jackie Brenston and Otis 
- Redding. Their icy-cold tones will convert you to swing blues if you aren't 
- already a fan. Come relax with The FrostKings!\n\nAbout the 
- artists\n\n\n	Alex De Lazzari is one of New York's youngest tenor 
- saxophonists.\n	Big Al Krotoff\, a native of New Jersey\, provides vocals 
- and guitar. He has played with North Jersey favorites such as the Voodoo 
- Road Blues Band\, the Lark Brothers Band\, and currently the FrostKings for 
- over 20 years.\n	Masaaki Saito plays upright bass. Originally from North 
- Jersey\, he began playing guitar at the age of 13.\n	For more than 35 
- years\, Harry "Hurricane" Fiorilli has been rocking on drums and providing 
- a solid foundation for The FrostKings.\n\n\n
-LOCATION:West Orange - Community Room 1
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17849583
-URL:https://bccls.libcal.com/event/17849583
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270125
@@ -7707,6 +7679,18 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:ESL
 UID:LibCal-10341-17318619
 URL:https://bccls.libcal.com/event/17318619
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271222T190000Z
+DTEND:20271222T203000Z
+DTSTAMP:20271222T000000Z
+SUMMARY:Learn English
+DESCRIPTION:Drop in ESL Class with Instructor Jason Graves
+LOCATION:Literacy Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318695
+URL:https://bccls.libcal.com/event/17318695
 END:VEVENT
 
 END:VCALENDAR
