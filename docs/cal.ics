@@ -8,32 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DTSTAMP:20261130T000000Z
-SUMMARY:Grab & Create: Take Home Craft
-DESCRIPTION:Grab & Create a paper roll scarecrow. For children of all ages.
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Craft
-UID:LibCal-10341-17873219
-URL:https://bccls.libcal.com/event/17873219
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20261130T230000Z
-DTEND:20261201T000000Z
-DTSTAMP:20261130T000000Z
-SUMMARY:Rosetta Stone Language Lab
-DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
- language learning software is available for free with your library card. 
- Find a program specifically tailored to your learning style and strengthen 
- your language skills for travel\, work\, or fun.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-16094982
-URL:https://bccls.libcal.com/event/16094982
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261201T160000Z
 DTEND:20261201T163000Z
 DTSTAMP:20261201T000000Z
@@ -7691,6 +7665,38 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318695
 URL:https://bccls.libcal.com/event/17318695
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271222T190000Z
+DTEND:20271222T210000Z
+DTSTAMP:20271222T000000Z
+SUMMARY:Tech Talk
+DESCRIPTION:Welcome to Tech Talk. We offer the following:\n\n\n	2-hour 
+ NorthStar Digital Literacy class\n	Assistance with your computer\, 
+ smartphone\, tablet\, or other device\n	20-minute private sessions with 
+ tech instructors\n\n\nPlease call the Reference Desk to make your 
+ appointment: (973) 736-0196\n\nThis class meets in the Community Room while 
+ the lower level is repaired. Unfortunately\, computer access is limited.
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Technology
+UID:LibCal-10341-17318765
+URL:https://bccls.libcal.com/event/17318765
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20271227T230000Z
+DTEND:20271228T000000Z
+DTSTAMP:20271227T000000Z
+SUMMARY:Rosetta Stone Language Lab
+DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
+ language learning software is available for free with your library card. 
+ Find a program specifically tailored to your learning style and strengthen 
+ your language skills for travel\, work\, or fun.
+LOCATION:West Orange - Computer Lab
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-17318191
+URL:https://bccls.libcal.com/event/17318191
 END:VEVENT
 
 END:VCALENDAR
