@@ -8,19 +8,6 @@ X-WR-CALDESC:
 X-WR-TIMEZONE:America/New_York
 X-PUBLISHED-TTL:PT15M
 BEGIN:VEVENT
-DTSTART:20261201T160000Z
-DTEND:20261201T163000Z
-DTSTAMP:20261201T000000Z
-SUMMARY:Babies & Giggles Storytime
-DESCRIPTION:A story time filled with rhymes\, music and movement\, early 
- language development for caregivers & children ages 0-2.
-LOCATION:West Orange - Community Room 2
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:Story Time
-UID:LibCal-10341-17112523
-URL:https://bccls.libcal.com/event/17112523
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261202T180000Z
 DTEND:20261202T190000Z
 DTSTAMP:20261202T000000Z
@@ -1036,6 +1023,19 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-17318783
 URL:https://bccls.libcal.com/event/17318783
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270104T210000Z
+DTEND:20270104T220000Z
+DTSTAMP:20270104T000000Z
+SUMMARY:Drop in Craft: Winter Mason Jar Luminaries
+DESCRIPTION:Join us for a drop in craft in making winter mason jar 
+ luminaries! For children in grades K-2.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:Craft
+UID:LibCal-10341-18140649
+URL:https://bccls.libcal.com/event/18140649
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270104T230000Z
@@ -2234,6 +2234,24 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:
 UID:LibCal-10341-18092323
 URL:https://bccls.libcal.com/event/18092323
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270206T180000Z
+DTEND:20270206T190000Z
+DTSTAMP:20270206T000000Z
+SUMMARY:Teens Teach: Cursive Club- Please Register
+DESCRIPTION:Registration Required- Sign up at: 
+ https://docs.google.com/forms/d/e/1FAIpQLSeHqzfDMrAg5P28fqg1fF2BxZQkf5gzc8cru3Try_OY2HFALA/closedform\n\n 
+ \n\nHigh School Student Modesola will teach students 
+ cursive!\n\n\n	\n	Learn lowercase   uppercase cursive\n	\n	\n	Connect 
+ letters into words\n	\n	\n	Create your signature\n	\n	\n	Improve 
+ handwriting   fine motor skills\n	\n\n\nBest for ages 6 -10. This club 
+ meets on Saturdays January 9th\, 16th\, 23rd\, and February 6th.
+LOCATION:West Orange - Program Room
+ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
+CATEGORIES:
+UID:LibCal-10341-18325265
+URL:https://bccls.libcal.com/event/18325265
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20270206T200000Z
@@ -7682,21 +7700,6 @@ ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
 CATEGORIES:Technology
 UID:LibCal-10341-17318765
 URL:https://bccls.libcal.com/event/17318765
-END:VEVENT
-BEGIN:VEVENT
-DTSTART:20271227T230000Z
-DTEND:20271228T000000Z
-DTSTAMP:20271227T000000Z
-SUMMARY:Rosetta Stone Language Lab
-DESCRIPTION:Learn a new language with Rosetta Stone! \n\nThis award-winning 
- language learning software is available for free with your library card. 
- Find a program specifically tailored to your learning style and strengthen 
- your language skills for travel\, work\, or fun.
-LOCATION:West Orange - Computer Lab
-ORGANIZER;CN="West Orange Library":MAILTO:events@westorange.bccls.org
-CATEGORIES:
-UID:LibCal-10341-17318191
-URL:https://bccls.libcal.com/event/17318191
 END:VEVENT
 
 END:VCALENDAR
